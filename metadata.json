@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard AI",
+  "description": "Multi-tenant phishing email triage and educational employee feedback workspace for Microsoft 365 and Google Workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
